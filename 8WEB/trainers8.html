@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fitness Club</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style8.css">
+  <meta name="description" content="Modern fitness club" />
+</head>
+
+<body>
+<header>
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index8.html">FitZone</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navCollapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index8.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="programs8.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="trainers8.html">Trainers</a></li>
+          <li class="nav-item"><a class="nav-link" href="about8.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<section id="trainers" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="mb-4" data-i18n="trainers.title">Our Trainers</h2>
+        <div id="trainerList" class="row g-4">
+        </div>
+    </div>
+</section>
+<div class="modal fade" id="trainerModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="trainerModalTitle">Trainer</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="trainerModalBody">
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="py-4 bg-dark text-white">
+    <div class="container d-flex justify-content-between align-items-center">
+    <div>© <span id="year"></span> Fitness</div>
+    </div>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/theme8.js"></script>
+</body>
+</html>
